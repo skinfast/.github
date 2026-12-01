@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://fastskin.ir">
-  <img src="../assets/fastskin-hero.svg" alt="FastSkin — Instant CS2 & TF2 Skin Marketplace" width="100%" />
+  <img src="https://raw.githubusercontent.com/skinfast/.github/main/assets/fastskin-hero.svg" alt="FastSkin — Instant CS2 & TF2 Skin Marketplace" width="100%" />
 </a>
 
 <br />
