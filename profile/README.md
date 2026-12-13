@@ -24,7 +24,11 @@
 
 ---
 
-### 🧩 Platform Ecosystem
+### 🧩 Platform Architecture
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/skinfast/.github/main/assets/platform-architecture.svg" alt="FastSkin Platform Architecture" width="100%" />
+</p>
 
 | Surface | Repository | Core Stack | Role |
 | :--- | :--- | :--- | :--- |
