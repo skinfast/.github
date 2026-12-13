@@ -30,11 +30,11 @@
   <img src="https://raw.githubusercontent.com/skinfast/.github/main/assets/platform-architecture.svg" alt="FastSkin Platform Architecture" width="100%" />
 </p>
 
-| Surface | Repository | Core Stack | Role |
+| Surface | Visibility | Core Stack | Role |
 | :--- | :--- | :--- | :--- |
-| **Storefront** | [`skinfast/frontend`](https://github.com/skinfast/frontend) | `Next.js 16` · `React 19` · `Tailwind v4` · `next-intl` | Bilingual (`fa`/`en`) user marketplace, trade & wallet UI |
-| **Core API & Worker** | [`skinfast/backend`](https://github.com/skinfast/backend) | `.NET 10` · `PostgreSQL 16` · `Redis` · `SignalR` · `SteamKit2` | REST API, payment router, ledger & Steam trade-offer bots |
-| **Operations Panel** | [`skinfast/admin`](https://github.com/skinfast/admin) | `React` · `Refine` · `TypeScript` · `Vite` | Pricing rules, gateway controls, KYC, trades & live support inbox |
+| **Storefront** | `Private Service` | `Next.js 16` · `React 19` · `Tailwind v4` · `next-intl` | Bilingual (`fa`/`en`) user marketplace, trade & wallet UI |
+| **Core API & Worker** | `Private Service` | `.NET 10` · `PostgreSQL 16` · `Redis` · `SignalR` · `SteamKit2` | REST API, payment router, ledger & Steam trade-offer bots |
+| **Operations Panel** | `Private Service` | `React` · `Refine` · `TypeScript` · `Vite` | Pricing rules, gateway controls, KYC, trades & live support inbox |
 
 ---
 
