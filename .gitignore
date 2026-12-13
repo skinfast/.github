@@ -1,0 +1,11 @@
+# Logs
+*.log
+
+# Env
+.env
+.env.local
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
